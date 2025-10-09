@@ -2,6 +2,13 @@
 
 A full-stack application to track and evaluate accessibility features in video games, built with React, TypeScript, Node.js, Express, and MongoDB.
 
+## INSTRUCTIONS TO VIEW THE SITE -
+
+- 1- INSTALL THE DEPENDENCIES MENTIONED BELOW
+- 2- SAVE THE CODE TO YOUR MACHINE 
+- 3- START THE BACKEND SERVER 
+- 4- THEN VIEW THE WEBSITE ON GITHUB - https://jassasssin.github.io/Playable-Game_Accessibility_Checker/ OR ON THE LOCAL HOST http://localhost:5173
+
 ## Features
 
 - 📊 Dashboard with statistics (total games, average accessibility score, total features)
